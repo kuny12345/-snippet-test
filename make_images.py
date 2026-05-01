@@ -67,8 +67,25 @@ def carpal_tunnel():
     img.save(OUT + "carpal-tunnel.png", "PNG", optimize=True)
 
 
+def tennis_elbow():
+    img, d = base("테니스엘보(외측상과염)")
+    ux, uy = 70, 130
+    d.rectangle([(ux, uy), (ux+150, uy+50)], fill=(255,220,200), outline=(180,120,90), width=2)
+    fx, fy = ux+150, uy+25
+    d.line([(fx, fy), (fx+170, fy+50)], fill=(180,120,90), width=40)
+    d.line([(fx, fy), (fx+170, fy+50)], fill=(255,220,200), width=36)
+    cx, cy = ux+150, uy+25
+    d.ellipse([(cx-22, cy-22), (cx+22, cy+22)], fill=(255,220,200), outline=(180,120,90), width=2)
+    d.ellipse([(cx-12, cy-26), (cx+12, cy-2)], outline=(220,40,40), width=4)
+    d.ellipse([(cx-6, cy-20), (cx+6, cy-8)], fill=(255,80,80))
+    d.text((cx+30, cy-30), "외측 통증", font=ImageFont.truetype(FONT, 14), fill=(180,40,40))
+    caption(d, "팔꿈치 바깥쪽 통증 (외측상과염)", "테니스엘보 통증 위치")
+    img.save(OUT + "tennis-elbow.png", "PNG", optimize=True)
+
+
 rounded_shoulder()
 text_neck()
 plantar_fasciitis()
 carpal_tunnel()
-print("4 images saved")
+tennis_elbow()
+print("5 images saved")
