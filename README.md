@@ -25,7 +25,7 @@
 
 ## GitHub Pages 배포 후 해야 할 일
 
-1. 모든 파일 안의 `https://kuny12345.github.io/-snippet-test/` 를 실제 발급받은 URL로 일괄 치환.
+1. 모든 파일 안의 `https://kuny12345.github.io/` 를 실제 발급받은 URL로 일괄 치환.
 2. 네이버 서치어드바이저(https://searchadvisor.naver.com)에 사이트 등록.
 3. 사이트맵 제출: `sitemap.xml`.
 4. URL 수집 요청: 각 서브페이지를 개별 등록.
