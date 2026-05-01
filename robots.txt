@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://example.github.io/snippet-test/sitemap.xml
+Sitemap: https://kuny12345.github.io/-snippet-test/sitemap.xml
